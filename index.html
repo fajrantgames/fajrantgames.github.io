@@ -1,105 +1,267 @@
 <!doctype html>
 <html lang="pl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fajrant Games, polskie studio gier mobilnych</title>
-  <meta name="description" content="Fajrant Games to polskie studio gier mobilnych. Marka należy do spółki TEST SOFT sp. z o.o.">
-  <link rel="icon" href="assets/fajrant-games-znak-ciemne-512.png">
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Fajrant Games, polskie studio gier mobilnych</title>
+<meta name="description" content="Fajrant Games to polskie studio gier mobilnych. Marka należy do spółki TEST SOFT sp. z o.o.">
+<meta name="theme-color" content="#ffe3ac">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://fajrantgames.github.io/">
+<meta property="og:title" content="Fajrant Games, polskie studio gier mobilnych">
+<meta property="og:description" content="Tworzymy gry mobilne na Androida. Zobacz Nosacza: Obronę Posesji.">
+<meta property="og:image" content="https://fajrantgames.github.io/assets/v3/og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Słońce-zegar pokazuje szesnastą. Zza płotu działki wyglądają dwaj sąsiedzi, a przed płotem stoi Janusz z kebabem.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/fajrant-games-znak-ciemne-512.png">
+<link rel="preload" href="assets/fonts/Sora-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/v3/strona.css">
+<script src="assets/v3/strona.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#tresc">Przejdź do treści</a>
-<header class="top dark"><div class="wrap bar">
-  <a class="brand" href="index.html"><img src="assets/fajrant-games-znak-ciemne-512.png" width="40" height="40" alt="">Fajrant Games</a>
-  <nav class="nav" aria-label="Nawigacja główna"><a href="#gry">Gry</a><a href="#kontakt">Kontakt</a></nav>
-</div></header>
+<a class="skok" href="#tresc">Przejdź do treści</a>
+<header class="gora wrap">
+  <a class="znak" href="#top"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="z1" cx="22" cy="22" r="20"/><circle class="z2" cx="22" cy="22" r="16"/><path class="z3" d="M22 22V10M22 22l8 4.6"/></svg>Fajrant Games</a>
+  <nav aria-label="Główna"><a href="#nosacz">Nosacz</a> <a href="#jak">Jak robimy gry</a> <a href="#kontakt">Kontakt</a></nav>
+</header>
 <main id="tresc" tabindex="-1">
-<section class="hero dark" aria-labelledby="studio"><div class="wrap hero-in">
-  <div class="hero-copy">
-    <img class="mark mark-top" src="assets/fajrant-games-znak-ciemne-512.png" width="200" height="200" alt="">
-    <p class="eyebrow">Studio gier mobilnych</p>
-    <h1 id="studio">Fajrant Games</h1>
-    <p class="lead">Polskie studio. Tworzymy gry mobilne na Androida.</p>
-    <div class="actions"><a class="btn btn-main" href="#gry">Zobacz gry<span class="chev down" aria-hidden="true"></span></a><a class="btn btn-ghost" href="#kontakt">Kontakt</a></div>
-  </div>
-  <img class="mark mark-side" src="assets/fajrant-games-znak-ciemne-512.png" width="200" height="200" alt="">
-  <a class="tap" href="#gry"><span class="ring" aria-hidden="true"></span><span class="tap-text" lang="en">Tap to Continue</span><span class="vh">, przejdź do listy gier</span><span class="chev down" aria-hidden="true"></span></a>
-</div></section>
 
-<section class="section about" aria-labelledby="kim"><div class="wrap">
-  <p class="kicker">Studio</p>
-  <h2 id="kim">Kim jesteśmy</h2>
-  <div class="prose">
-  <p>Fajrant Games to polskie studio gier mobilnych. Tworzymy gry mobilne na Androida.</p>
-  <p>Marka Fajrant Games należy do spółki TEST SOFT sp. z o.o. z Nasielska. Pełne dane spółki znajdziesz w sekcji Kontakt.</p>
+<section class="wejscie" id="top">
+  <div class="niebo"></div>
+  <svg class="zegar" viewBox="0 0 640 640" aria-hidden="true">
+    <g class="promienie"><path transform="rotate(0 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(30 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(60 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(90 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(120 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(150 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(180 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(210 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(240 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(270 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(300 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(330 320 320)" d="M311 6h18l-3 44h-12z"/></g>
+    <circle class="obrecz" cx="320" cy="320" r="248"/><circle class="tarcza" cx="320" cy="320" r="222"/>
+    <g class="kreski"><path transform="rotate(0 320 320)" d="M320 118v30"/><path transform="rotate(30 320 320)" d="M320 122v16"/><path transform="rotate(60 320 320)" d="M320 122v16"/><path transform="rotate(90 320 320)" d="M320 118v30"/><path transform="rotate(120 320 320)" d="M320 122v16"/><path transform="rotate(150 320 320)" d="M320 122v16"/><path transform="rotate(180 320 320)" d="M320 118v30"/><path transform="rotate(210 320 320)" d="M320 122v16"/><path transform="rotate(240 320 320)" d="M320 122v16"/><path transform="rotate(270 320 320)" d="M320 118v30"/><path transform="rotate(300 320 320)" d="M320 122v16"/><path transform="rotate(330 320 320)" d="M320 122v16"/></g>
+    <path class="wsk godz" d="M320 320V196"/><path class="wsk min" d="M320 320V146"/><circle class="os" cx="320" cy="320" r="17"/>
+  </svg>
+  <div class="wrap wejscie-tekst">
+    <h1><span>Wybiła szesnasta.</span> <span>Pora bronić działki.</span></h1>
+    <p>Fajrant Games to polskie studio. Tworzymy gry mobilne na Androida.</p>
+    <a class="guzik" href="#nosacz">Zobacz Nosacza</a>
   </div>
-  <ul class="facts"><li>Studio z Polski</li><li class="dot-grass">Android</li></ul>
-</div></section>
+  <div class="scena">
+    <div class="trawa"></div>
+    <img class="ktos kosiarz" src="assets/v3/kosiarz-300.webp" srcset="assets/v3/kosiarz-300.webp 300w, assets/v3/kosiarz-460.webp 460w" sizes="(max-width: 767px) 138px, 18vw" width="952" height="1450" alt="Sąsiad w słomkowym kapeluszu, z kosą na ramieniu, zagląda zza płotu.">
+    <img class="ktos mirek" src="assets/v3/mirek-340.webp" srcset="assets/v3/mirek-340.webp 340w, assets/v3/mirek-451.webp 451w" sizes="(max-width: 767px) 150px, 20vw" width="451" height="600" alt="Sąsiad Mirek w kraciastej koszuli stoi za płotem.">
+    <img class="plot" src="assets/v3/plot-dzialka-1040.webp" srcset="assets/v3/plot-dzialka-1040.webp 1040w, assets/v3/plot-dzialka-1440.webp 1440w, assets/v3/plot-dzialka-2079.webp 2079w" sizes="(max-width: 767px) 480px, 100vw" width="2079" height="481" alt="Płot z zielonej siatki, żywopłot i furtka: granica działki z gry Nosacz: Obrona Posesji." fetchpriority="high">
+    <img class="janusz" src="assets/v3/janusz-300.webp" srcset="assets/v3/janusz-300.webp 300w, assets/v3/janusz-495.webp 495w" sizes="(max-width: 767px) 126px, 18vw" width="495" height="800" alt="Janusz w granatowym dresie stoi przed płotem z kebabem w ręce.">
+  </div>
+</section>
 
-<section class="section games" id="gry" tabindex="-1" aria-labelledby="gry-h"><div class="wrap">
-  <p class="kicker">Katalog</p>
-  <h2 id="gry-h">Nasze gry</h2>
-  <div class="katalog">
-  <!-- KATALOG GIER: jedna gra = jedna karta <article class="karta-gry">. Karta „Kolejne gry w drodze” zostaje ostatnia. Karta prowadzi do regulaminu i polityki. Podstrony gry jeszcze nie ma. -->
-    <article class="karta-gry" aria-labelledby="karta-nosacz">
-      <div class="cover" aria-hidden="true"><span class="age">18+</span><span class="cover-title">NOSACZ</span><span class="cover-sub">OBRONA POSESJI</span></div>
-      <div class="body">
-        <h3 id="karta-nosacz">Nosacz: Obrona Posesji</h3>
-        <ul class="pills" aria-label="Status i platformy"><li class="pill pill-out">Android</li><li class="pill pill-status">W przygotowaniu</li><li class="pill pill-age">Tylko dla dorosłych 18+</li></ul>
-        <p class="desc">Gra akcji i obrony dla dorosłych z dosadnym humorem. Bronisz działki przed sąsiadami: stawiasz zraszacze, wołasz kumpli i odpierasz kolejne fale. Gra płatna. Bez reklam i bez zakupów w grze.</p>
-        <p class="links"><a href="gry/nosacz/regulamin/index.html">Regulamin gry</a><a href="gry/nosacz/prywatnosc/index.html">Polityka prywatności gry</a></p>
+<section class="nosacz" id="nosacz" aria-labelledby="nosacz-h">
+  <span class="kotwica" id="gry"></span>
+  <div class="wrap nosacz-uklad">
+    <div>
+      <h2 id="nosacz-h">Nosacz: Obrona Posesji</h2>
+      <p class="duzy">Gra akcji i obrony dla dorosłych z dosadnym humorem. Bronisz działki przed sąsiadami: stawiasz zraszacze, wołasz kumpli i odpierasz kolejne fale.</p>
+      <p class="stan"><strong>W przygotowaniu.</strong> Android, tylko dla dorosłych 18+.</p>
+      <p>Gra płatna. Bez reklam i bez zakupów w grze. Rozgrywka działa offline i nie wymaga konta w grze.</p>
+      <p class="linki"><a href="gry/nosacz/regulamin/index.html">Regulamin gry</a> <a href="gry/nosacz/prywatnosc/index.html">Polityka prywatności gry</a></p>
+    </div>
+    <figure>
+      <img class="gra" src="assets/v3/gra-dzialka-720.webp" srcset="assets/v3/gra-dzialka-720.webp 720w, assets/v3/gra-dzialka-1080.webp 1080w" sizes="(max-width: 767px) 88vw, (max-width: 1294px) 34vw, 440px" width="1080" height="1920" alt="Zrzut z gry: fala 15 na Działce ROD. Sąsiedzi idą dwiema drogami, od hortensji i od pomidorów, a Janusz stoi przy zraszaczu." loading="lazy" decoding="async">
+      <figcaption>Działka ROD, fala 15. Zrzut z gry.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section aria-labelledby="ploty-h">
+  <div class="wrap ploty-wstep">
+    <h2 id="ploty-h">Dziesięć miejsc. Każde ma własny płot.</h2>
+    <p>Działkę już znasz. Dalej są blok, dżungla i stacja kosmiczna. Sąsiedzi trafiają wszędzie.</p>
+  </div>
+  <article class="pas pas-klatka" data-ruch>
+    <div class="pas-tekst wrap">
+      <h3>Klatka schodowa</h3>
+      <p>Tu płot to ściana z domofonem. Sąsiedzi przychodzą w piżamach, a zamiast zraszacza masz zsyp na śmieci.</p>
+    </div>
+    <div class="pas-gra"><img class="gra" src="assets/v3/gra-klatka-720.webp" srcset="assets/v3/gra-klatka-720.webp 720w, assets/v3/gra-klatka-1080.webp 1080w" sizes="(max-width: 767px) 88vw, (max-width: 1619px) 42vw, 680px" width="1080" height="1190" alt="Zrzut z gry: korytarz w bloku, sąsiedzi w piżamach, zsyp na śmieci i Janusz." loading="lazy" decoding="async"></div>
+    <img class="gosc" src="assets/v3/pizama-271.webp" width="271" height="600" alt="Zaspany sąsiad w spodniach od piżamy, z kubkiem w ręce." loading="lazy" decoding="async">
+    <div class="plot-miejsce" data-czujka><img class="plot" src="assets/v3/plot-klatka-1040.webp" srcset="assets/v3/plot-klatka-1040.webp 1040w, assets/v3/plot-klatka-1440.webp 1440w, assets/v3/plot-klatka-2078.webp 2078w" sizes="(max-width: 767px) 480px, 100vw" width="2078" height="623" alt="" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="pas pas-dzungla" data-ruch>
+    <div class="pas-tekst wrap">
+      <h3>Wyprawa do Dżungli</h3>
+      <p>Płot z bambusa, totem pośrodku i opryskiwacz na komary. Na sąsiadów też działa.</p>
+    </div>
+    <div class="pas-gra"><img class="gra" src="assets/v3/gra-dzungla-720.webp" srcset="assets/v3/gra-dzungla-720.webp 720w, assets/v3/gra-dzungla-1080.webp 1080w" sizes="(max-width: 767px) 88vw, (max-width: 1619px) 42vw, 680px" width="1080" height="1190" alt="Zrzut z gry: ścieżka w dżungli, sąsiedzi w strojach podróżników, opryskiwacz i Grażyna." loading="lazy" decoding="async"></div>
+    <div class="plot-miejsce" data-czujka><img class="plot" src="assets/v3/plot-dzungla-1040.webp" srcset="assets/v3/plot-dzungla-1040.webp 1040w, assets/v3/plot-dzungla-1440.webp 1440w, assets/v3/plot-dzungla-2100.webp 2100w" sizes="(max-width: 767px) 480px, 100vw" width="2100" height="550" alt="" loading="lazy" decoding="async"></div>
+  </article>
+  <article class="pas pas-kosmos" data-ruch>
+    <div class="pas-tekst wrap">
+      <h3>Stacja Kosmiczna</h3>
+      <p>Kosmici przychodzą w dresach. Odpierasz ich słoikami z wyrzutni.</p>
+    </div>
+    <div class="pas-gra" data-czujka><img class="gra" src="assets/v3/gra-kosmos-720.webp" srcset="assets/v3/gra-kosmos-720.webp 720w, assets/v3/gra-kosmos-1080.webp 1080w" sizes="(max-width: 767px) 88vw, (max-width: 1619px) 42vw, 680px" width="1080" height="1190" alt="Zrzut z gry: pokład stacji, kosmici w żółtych dresach, Janusz i wyrzutnie słoików." loading="lazy" decoding="async"></div>
+    <div class="plot-miejsce"><img class="plot" src="assets/v3/plot-kosmos-1040.webp" srcset="assets/v3/plot-kosmos-1040.webp 1040w, assets/v3/plot-kosmos-1440.webp 1440w, assets/v3/plot-kosmos-2100.webp 2100w" sizes="(max-width: 767px) 480px, 100vw" width="2100" height="550" alt="" loading="lazy" decoding="async"></div>
+  </article>
+  <div class="pary">
+    <article class="pol pol-pustynia" data-ruch>
+      <div class="pol-tekst">
+        <h3>Oaza na Pustyni</h3>
+        <p>Brama z piaskowca i wiatrak na przedłużaczu.</p>
+      </div>
+      <div class="pol-scena">
+        <img class="gra" src="assets/v3/gra-pustynia-720.webp" srcset="assets/v3/gra-pustynia-720.webp 720w, assets/v3/gra-pustynia-1080.webp 1080w" sizes="(max-width: 767px) 88vw, 34vw" width="1080" height="1190" alt="Zrzut z gry: pustynia, Teściowa, jamniki i wiatrak." loading="lazy" decoding="async">
+        <div class="plot-miejsce" data-czujka><img class="plot" src="assets/v3/plot-pustynia-780.webp" srcset="assets/v3/plot-pustynia-780.webp 780w, assets/v3/plot-pustynia-1200.webp 1200w" sizes="(max-width: 767px) 520px, 52vw" width="2100" height="550" alt="" loading="lazy" decoding="async"></div>
       </div>
     </article>
-    <div class="next" role="note" aria-label="Kolejne gry w drodze">
-      <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
-      <h3>Kolejne gry w drodze</h3>
-      <p>Pracujemy nad następnymi grami. Gdy będą gotowe, pokażemy je tutaj.</p>
-    </div>
+    <article class="pol pol-podziemia" data-ruch>
+      <div class="pol-tekst">
+        <h3>Podziemia Kopalni</h3>
+        <p>Latarnia na płocie i taśmociąg z węglem.</p>
+      </div>
+      <div class="pol-scena" data-czujka>
+        <img class="gra" src="assets/v3/gra-podziemia-720.webp" srcset="assets/v3/gra-podziemia-720.webp 720w, assets/v3/gra-podziemia-1080.webp 1080w" sizes="(max-width: 767px) 88vw, 34vw" width="1080" height="1190" alt="Zrzut z gry: podziemia kopalni, górnicy i klatki z kanarkami." loading="lazy" decoding="async">
+        <div class="plot-miejsce"><img class="plot" src="assets/v3/plot-podziemia-780.webp" srcset="assets/v3/plot-podziemia-780.webp 780w, assets/v3/plot-podziemia-1200.webp 1200w" sizes="(max-width: 767px) 520px, 52vw" width="2100" height="550" alt="" loading="lazy" decoding="async"></div>
+      </div>
+    </article>
   </div>
-</div></section>
+  <ul class="ulica" role="list">
+    <li class="u-podworko">
+      <img src="assets/v3/plot-podworko-780.webp" srcset="assets/v3/plot-podworko-780.webp 780w, assets/v3/plot-podworko-1200.webp 1200w" sizes="(max-width: 767px) 100vw, 50vw" width="2078" height="502" alt="" loading="lazy" decoding="async">
+      <h3>Podwórko</h3>
+      <p>Trzepak, ławka i kosz pod blokiem.</p>
+    </li>
+    <li class="u-grill">
+      <img src="assets/v3/plot-grill-780.webp" srcset="assets/v3/plot-grill-780.webp 780w, assets/v3/plot-grill-1200.webp 1200w" sizes="(max-width: 767px) 100vw, 50vw" width="2172" height="570" alt="" loading="lazy" decoding="async">
+      <h3>Grill u Mirka</h3>
+      <p>Lampki na sztachetach, stół już nakryty.</p>
+    </li>
+    <li class="u-swietlica">
+      <img src="assets/v3/plot-swietlica-780.webp" srcset="assets/v3/plot-swietlica-780.webp 780w, assets/v3/plot-swietlica-1200.webp 1200w" sizes="(max-width: 767px) 100vw, 50vw" width="2172" height="620" alt="" loading="lazy" decoding="async">
+      <h3>Zebranie wspólnoty</h3>
+      <p>Tablica ogłoszeń wisi przy wejściu.</p>
+    </li>
+    <li class="u-plaza">
+      <img src="assets/v3/plot-plaza-780.webp" srcset="assets/v3/plot-plaza-780.webp 780w, assets/v3/plot-plaza-1200.webp 1200w" sizes="(max-width: 767px) 100vw, 50vw" width="2100" height="550" alt="" loading="lazy" decoding="async">
+      <h3>Plaża nad Bałtykiem</h3>
+      <p>Koło ratunkowe, liny i muszle.</p>
+    </li>
+  </ul>
+</section>
 
-<section class="section contact" id="kontakt" tabindex="-1" aria-labelledby="kontakt-h"><div class="wrap">
-  <p class="kicker">Kontakt</p>
-  <h2 id="kontakt-h">Napisz do nas</h2>
-  <div class="kontakt-grid">
-    <div class="panel">
-      <a class="mail" href="mailto:testsoftfabryka@gmail.com">testsoftfabryka@gmail.com</a>
-      <p>Napisz w sprawie gier, współpracy albo danych osobowych.</p>
+<section class="jak" id="jak" aria-labelledby="jak-h">
+  <div class="wrap"><h2 id="jak-h">Jak robimy gry</h2></div>
+  <div class="wrap psy">
+    <div class="psy-tekst">
+      <h3>Na dżunglę pies potrzebuje kaloszy</h3>
+      <p>Na działce pilnuje pies. W innych miejscach tę samą robotę dostaje ktoś stamtąd. Tak powstało dziesięciu stróżów, po jednym na każde miejsce.</p>
     </div>
-    <address class="panel spolka">
-      <h3>TEST SOFT spółka z ograniczoną odpowiedzialnością</h3>
-      <p>Cegielnia Psucka 383, 05-190 Nasielsk, Polska</p>
-      <p>Sąd rejestrowy: Sąd Rejonowy w Białymstoku, XII Wydział Gospodarczy Krajowego Rejestru Sądowego</p>
-      <p>KRS 0001175505 · NIP 5311727534 · REGON 541905200</p>
-      <p>Kapitał zakładowy: 10 000,00 zł</p>
+    <ul role="list">
+      <li><img src="assets/v3/pies-194.webp" width="194" height="165" alt="" loading="lazy" decoding="async"><b>Pies na łańcuchu</b> <span>Działka ROD</span></li>
+      <li><img src="assets/v3/podworko-pies-278.webp" width="278" height="384" alt="" loading="lazy" decoding="async"><b>Kocur z piwnicy</b> <span>Podwórko</span></li>
+      <li><img src="assets/v3/klatka-pies-265.webp" width="265" height="300" alt="" loading="lazy" decoding="async"><b>Wycieraczka z pieskiem</b> <span>Klatka schodowa</span></li>
+      <li><img src="assets/v3/grill-pies-334.webp" width="334" height="342" alt="" loading="lazy" decoding="async"><b>Jeż spod tui</b> <span>Grill u Mirka</span></li>
+      <li><img src="assets/v3/swietlica-pies-380.webp" width="380" height="310" alt="" loading="lazy" decoding="async"><b>Szatnia z woźnym</b> <span>Zebranie wspólnoty</span></li>
+      <li><img src="assets/v3/kosmos-pies-283.webp" width="283" height="384" alt="" loading="lazy" decoding="async"><b>Pies w skafandrze</b> <span>Stacja Kosmiczna</span></li>
+      <li><img src="assets/v3/pustynia-pies-298.webp" width="298" height="384" alt="" loading="lazy" decoding="async"><b>Jamnik kopiący dołki</b> <span>Oaza na Pustyni</span></li>
+      <li><img src="assets/v3/plaza-pies-308.webp" width="308" height="384" alt="" loading="lazy" decoding="async"><b>Krab z zamku z piasku</b> <span>Plaża nad Bałtykiem</span></li>
+      <li><img src="assets/v3/dzungla-pies-334.webp" width="334" height="384" alt="" loading="lazy" decoding="async"><b>Kundel w kaloszach</b> <span>Wyprawa do Dżungli</span></li>
+      <li><img src="assets/v3/podziemia-pies-198.webp" width="198" height="384" alt="" loading="lazy" decoding="async"><b>Kanarek w klatce</b> <span>Podziemia Kopalni</span></li>
+    </ul>
+  </div>
+
+  <div class="podglada">
+    <div class="wrap podglada-uklad">
+      <img class="okno" src="assets/v3/psiapsi-402.webp" width="402" height="400" alt="Psiapsi wychyla się z okna z zielonymi okiennicami i pokazuje palcem." loading="lazy" decoding="async">
+      <div>
+        <h3>Sąsiedzi patrzą, jak grasz</h3>
+        <p>Od trzeciej fali sąsiedzi mogą przyjść przygotowani. Gdy bronisz się głównie jednym, następna fala będzie na to gotowa.</p>
+        <div class="proba">
+          <p class="proba-pyt" id="pyt">Czym bronisz działki?</p>
+          <div class="proba-guziki" role="group" aria-labelledby="pyt" hidden><button type="button" aria-pressed="true" data-odp="budowle">Głównie budowlami</button> <button type="button" aria-pressed="false" data-odp="janusz">Prawie samym Januszem</button></div>
+          <dl class="proba-odp" aria-live="polite">
+            <div data-odp="budowle"><dt>Głównie budowlami</dt><dd>„Spisali monitoring — budowle biją słabiej”</dd></div>
+            <div data-odp="janusz"><dt>Prawie samym Januszem</dt><dd>„Mają pismo — Janusz bije słabiej”</dd></div>
+          </dl>
+          <p class="male">Oba teksty pochodzą z gry.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="drogi">
+    <div class="wrap">
+      <h3>Czterdzieści dróg i każda ma nazwę</h3>
+      <p class="wstep">Na każde miejsce prowadzą cztery. Nowe otwierają się od fal 11, 21 i 31, a tablice mówią, skąd idą sąsiedzi.</p>
+      <p class="nazwy"><span>Od pomidorów</span> <span class="mocna">Od hortensji</span> <span>Od porzeczek</span> <span>Od kompostu</span> <span>Od piaskownicy</span> <span>Od śmietnika</span> <span>Od parkingu</span> <span>Z kanału</span> <span>Od wycieraczki</span> <span>Od wiadra</span> <span>Od kaloryfera</span> <span>Od sąsiadów</span> <span>Od krasnala</span> <span class="mocna">Od węża</span> <span>Od grządek</span> <span>Od konewki</span> <span>Od gabloty</span> <span>Od krzeseł</span> <span>Od stołu</span> <span>Od kwiatka</span> <span>Od anteny</span> <span class="mocna">Od butli</span> <span>Od skrzynki</span> <span>Od paneli</span> <span>Od czaszki</span> <span>Od koła</span> <span>Od kłody</span> <span>Od kaktusów</span> <span>Od baru</span> <span>Od zamku</span> <span>Od parasola</span> <span class="mocna">Od klapek</span> <span>Od bananów</span> <span>Od kokosa</span> <span>Od hibiskusa</span> <span class="mocna">Od storczyka</span> <span>Od bajorka</span> <span>Od kryształu</span> <span>Od kilofa</span> <span>Od grzybów</span></p>
+    </div>
+  </div>
+
+  <!-- Blok o robocie: początek -->
+  <div class="wrap robot" data-ruch>
+    <div>
+      <h3>Trudność sprawdzał robot</h3>
+      <p>Gdy dodaliśmy na mapach nowe drogi, robot rozegrał po 60 gier w każdym z dziesięciu miejsc. Działka okazała się za trudna, więc osłabialiśmy sąsiadów i puszczaliśmy go ponownie.</p>
+    </div>
+    <dl data-czujka>
+      <div>
+        <dt>Przed zmianą dróg</dt>
+        <dd><svg viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true"><path class="puste" d="M1 40V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34z"/><path class="pelne" d="M1 40V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34z"/></svg><span><b>21</b> z 60 wygranych</span></dd>
+      </div>
+      <div>
+        <dt>Po dodaniu dróg</dt>
+        <dd><svg viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true"><path class="puste" d="M1 40V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34z"/><path class="pelne" d="M1 40V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34z"/></svg><span><b>4</b> z 60 wygranych</span></dd>
+      </div>
+      <div>
+        <dt>Po poprawce</dt>
+        <dd><svg viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true"><path class="puste" d="M1 40V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34z"/><path class="pelne" d="M1 40V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34zm10 0V6l4-5 4 5v34z"/></svg><span><b>22</b> z 60 wygranych</span></dd>
+      </div>
+    </dl>
+    <p class="male">Działka ROD, grudzień 2026. Jedna sztacheta to jedna gra. Robot nie gra jak człowiek, więc to nie jest prognoza dla graczy.</p>
+  </div>
+  <!-- Blok o robocie: koniec -->
+</section>
+
+<section class="dalej" aria-labelledby="dalej-h">
+  <svg class="zachod" viewBox="0 0 640 640" aria-hidden="true">
+    <g class="promienie"><path transform="rotate(0 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(30 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(60 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(90 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(120 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(150 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(180 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(210 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(240 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(270 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(300 320 320)" d="M311 6h18l-3 44h-12z"/><path transform="rotate(330 320 320)" d="M311 6h18l-3 44h-12z"/></g>
+    <circle class="obrecz" cx="320" cy="320" r="248"/><circle class="tarcza" cx="320" cy="320" r="222"/>
+    <g class="kreski"><path transform="rotate(0 320 320)" d="M320 118v30"/><path transform="rotate(30 320 320)" d="M320 122v16"/><path transform="rotate(60 320 320)" d="M320 122v16"/><path transform="rotate(90 320 320)" d="M320 118v30"/><path transform="rotate(120 320 320)" d="M320 122v16"/><path transform="rotate(150 320 320)" d="M320 122v16"/><path transform="rotate(180 320 320)" d="M320 118v30"/><path transform="rotate(210 320 320)" d="M320 122v16"/><path transform="rotate(240 320 320)" d="M320 122v16"/><path transform="rotate(270 320 320)" d="M320 118v30"/><path transform="rotate(300 320 320)" d="M320 122v16"/><path transform="rotate(330 320 320)" d="M320 122v16"/></g>
+    <path class="wsk godz" d="M320 320V196"/><path class="wsk min" d="M320 320V146"/><circle class="os" cx="320" cy="320" r="17"/>
+  </svg>
+  <div class="wrap">
+    <h2 id="dalej-h">Kolejne gry w drodze</h2>
+    <p>Pracujemy nad następnymi grami. Gdy będą gotowe, pokażemy je tutaj.</p>
+  </div>
+</section>
+
+<section class="kontakt" id="kontakt" aria-labelledby="kontakt-h">
+  <div class="wrap kontakt-uklad">
+    <div>
+      <h2 id="kontakt-h">Napisz do nas</h2>
+      <p>Napisz w sprawie gier, współpracy albo danych osobowych.</p>
+      <p><a class="mail" href="mailto:testsoftfabryka@gmail.com"><span>testsoftfabryka@<wbr>gmail.com</span></a></p>
+      <h3 class="dokumenty">Dokumenty gry</h3>
+      <p class="linki"><a href="gry/nosacz/regulamin/index.html">Regulamin gry</a> <a href="gry/nosacz/prywatnosc/index.html">Polityka prywatności gry</a></p>
+    </div>
+    <div>
+      <h3>Spółka</h3>
       <p>Gry wydajemy pod marką Fajrant Games.</p>
-      <p>E-mail: <a href="mailto:testsoftfabryka@gmail.com">testsoftfabryka@gmail.com</a></p>
-    </address>
+      <address>
+        <p>TEST SOFT spółka z ograniczoną odpowiedzialnością</p>
+        <p>Cegielnia Psucka 383, <span class="ciag">05-190 Nasielsk</span>, Polska</p>
+        <p>Sąd rejestrowy: Sąd Rejonowy w Białymstoku, XII Wydział Gospodarczy Krajowego Rejestru Sądowego</p>
+        <p><span class="numer">KRS 0001175505</span><i> · </i><span class="numer">NIP 5311727534</span><i> · </i><span class="numer">REGON 541905200</span></p>
+        <p>Kapitał zakładowy: 10 000,00 zł</p>
+      </address>
+    </div>
   </div>
-</div></section>
+</section>
 </main>
-<footer class="foot dark"><div class="wrap">
-  <div class="foot-grid">
-    <div class="foot-about"><a class="brand" href="index.html"><img src="assets/fajrant-games-znak-ciemne-512.png" width="48" height="48" alt="">Fajrant Games</a><p>Polskie studio gier mobilnych. Gry wydaje TEST SOFT sp. z o.o.</p></div>
-    <div><h2>Dane spółki</h2>
-      <dl class="firm">
-        <dt>Firma</dt><dd>TEST SOFT spółka z ograniczoną odpowiedzialnością</dd>
-        <dt>Adres</dt><dd>Cegielnia Psucka 383, 05-190 Nasielsk, Polska</dd>
-        <dt>KRS</dt><dd>0001175505</dd>
-        <dt>NIP</dt><dd>5311727534</dd>
-        <dt>REGON</dt><dd>541905200</dd>
-        <dt>Kapitał zakładowy</dt><dd>10 000,00 zł</dd>
-        <dt>Sąd rejestrowy</dt><dd>Sąd Rejonowy w Białymstoku, XII Wydział Gospodarczy Krajowego Rejestru Sądowego</dd>
-      </dl>
-    </div>
-    <div><h2>Dokumenty</h2>
-      <ul><li><a href="gry/nosacz/regulamin/index.html">Nosacz: regulamin</a></li><li><a href="gry/nosacz/prywatnosc/index.html">Nosacz: polityka prywatności</a></li></ul>
-      <h2>Kontakt</h2>
-      <ul><li><a href="mailto:testsoftfabryka@gmail.com">testsoftfabryka@gmail.com</a></li></ul>
-    </div>
+
+<footer class="stopka">
+  <div class="wrap">
+    <img src="assets/fajrant-games-znak-ciemne-512.png" width="512" height="512" alt="Fajrant Games" loading="lazy" decoding="async">
+    <p>Polskie studio gier mobilnych. Gry wydaje TEST SOFT sp. z o.o.</p>
+    <p>© 2026 TEST SOFT sp. z o.o. Fajrant Games jest marką spółki.</p>
   </div>
-  <p class="legal">© 2026 TEST SOFT sp. z o.o. Fajrant Games jest marką spółki.</p>
-</div></footer>
+</footer>
 </body>
 </html>

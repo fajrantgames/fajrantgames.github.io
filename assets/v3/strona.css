@@ -1,0 +1,297 @@
+/* Fajrant Games, strona główna v3 */
+@font-face{font-family:Sora;font-weight:600;src:url(../fonts/Sora-600.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Sora;font-weight:700;src:url(../fonts/Sora-700.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Inter;font-weight:400;src:url(../fonts/Inter-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Inter;font-weight:600;src:url(../fonts/Inter-600.woff2) format("woff2");font-display:swap}
+/* Zapas o wymiarach Sory i Intera: bez skoku tekstu przy wczytaniu kroju */
+@font-face{font-family:"Sora zapas";font-weight:600;src:local("Arial Bold");size-adjust:105.9%;ascent-override:91.6%;descent-override:27.4%;line-gap-override:0%}
+@font-face{font-family:"Sora zapas";font-weight:700;src:local("Arial Bold");size-adjust:106.8%;ascent-override:90.8%;descent-override:27.1%;line-gap-override:0%}
+@font-face{font-family:"Inter zapas";font-weight:400;src:local("Arial");size-adjust:106.2%;ascent-override:91.3%;descent-override:22.6%;line-gap-override:0%}
+@font-face{font-family:"Inter zapas";font-weight:600;src:local("Arial Bold");size-adjust:101.1%;ascent-override:96.0%;descent-override:23.7%;line-gap-override:0%}
+
+:root{
+  --ink:#151b2f;--night:#1e1c2e;--cream:#fff8ec;--gold:#ffb52e;--sun:#ff7a3d;--lawn:#123f2c;
+  --wyjscie:cubic-bezier(.23,1,.32,1);
+  --przejscie:cubic-bezier(.77,0,.175,1);
+  --opadanie:cubic-bezier(.32,.72,0,1);
+  --bok:clamp(20px,4.45vw,64px);
+  --sora:Sora,"Sora zapas",system-ui,sans-serif;
+  --inter:Inter,"Inter zapas",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font:400 1.0625rem/1.6 var(--inter);color:var(--ink);background:var(--cream);overflow-wrap:break-word}
+img,svg{display:block;max-width:100%;height:auto}
+h1,h2,h3{margin:0;font-family:var(--sora);font-weight:700;text-wrap:balance}
+/* min(…vw): przy tekście 200% najdłuższe słowo mieści się na telefonie */
+h2{font-size:min(clamp(2rem,1.45rem + 2.3vw,3.5rem),12.5vw);line-height:1.08;letter-spacing:-.02em}
+h3{font-size:min(clamp(1.5rem,1.25rem + 1vw,2.125rem),11vw);line-height:1.15;letter-spacing:-.015em}
+p{margin:0;max-width:60ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+button{font:inherit}
+main:focus{outline:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:4px}
+.wrap{width:100%;max-width:1312px;margin-inline:auto;padding-inline:var(--bok)}
+.skok{position:absolute;left:20px;top:12px;z-index:9;padding:12px 16px;background:var(--ink);color:#fff;transform:translateY(-200%)}
+.skok:focus{transform:none}
+.linki{display:flex;flex-wrap:wrap;gap:4px 28px}
+.linki a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+
+/* Nagłówek leży na scenie i nie jest przyklejony */
+.gora{position:absolute;inset:0 0 auto;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:24px;min-height:80px;padding-block:8px}
+.znak{display:flex;align-items:center;gap:10px;min-height:44px;font:700 1.25rem/1 var(--sora);text-decoration:none}
+.znak svg{width:36px;flex:none}
+.z1{fill:var(--gold)}.z2{fill:var(--sun)}.z3{fill:none;stroke:var(--ink);stroke-width:3.4;stroke-linecap:round}
+.gora nav{display:flex;flex-wrap:wrap;column-gap:32px}
+.gora nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+
+/* 1. Wejście */
+.wejscie{--zegar:min(640px,72svh,45vw);--kol:calc(min(100vw,1312px)/2 - var(--bok) + 52px);position:relative;min-height:min(100svh,max(640px,72vw));overflow:hidden;background:#cdd6d8}
+.niebo{position:absolute;inset:0;background:linear-gradient(#ffe3ac,#ffcf7d 52%,#ffb052)}
+.zegar{position:absolute;left:calc(50% + 52px);top:max(50% - 90px,var(--zegar)/2 + 3.5rem);width:var(--zegar);translate:0 -50%;overflow:visible}
+.promienie{fill:#fff3d6}.obrecz{fill:var(--gold)}.tarcza{fill:var(--sun)}
+.kreski{stroke:#7d2a08;stroke-width:7;stroke-linecap:round}
+.wsk{fill:none;stroke:var(--ink);stroke-linecap:round;transform-box:view-box;transform-origin:320px 320px}
+.godz{stroke-width:24;transform:rotate(120deg)}.min{stroke-width:15}.os{fill:var(--ink)}
+.wejscie-tekst{position:relative;z-index:3;padding-top:max(clamp(104px,17svh,168px),6.5rem);padding-bottom:calc(min(23.14vw,37svh) + 40px)}
+h1{max-width:min(9.8em,var(--kol) + 60px);font-size:clamp(2.5rem,1.6rem + 3.4vw,4.625rem);line-height:1.02;letter-spacing:-.035em}
+h1 span{display:block}
+.wejscie-tekst p{max-width:min(27em,var(--kol) - 8px);margin-top:20px;font-size:clamp(1.0625rem,.95rem + .5vw,1.375rem);line-height:1.45}
+.guzik{display:inline-flex;align-items:center;min-height:56px;margin-top:28px;padding:8px 26px;border-radius:10px;background:var(--ink);color:#fff;font:600 1.0625rem/1.2 var(--sora);text-decoration:none}
+.guzik:active,.proba button:active{transform:scale(.97)}
+/* Płot zajmuje najwyżej 37% wysokości okna, reszta chowa się pod dołem */
+.scena{position:absolute;inset:auto 0 0;bottom:min(0px,calc(37svh - 23.14vw));z-index:2;height:23.14vw}
+.scena .plot,.trawa,.scena::after{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.trawa{background:url(trawa.svg) 0 0/100% 100% no-repeat}
+/* Pas trawy pod płotem zasłania buty sąsiadów, zanim wyjrzą */
+.scena::after{content:"";z-index:1;top:95%;height:5%;background:url(trawa.svg) 0 100%/100% 2000% no-repeat}
+.ktos{position:absolute;z-index:1;bottom:20%}
+.kosiarz{left:43.5%;width:18vw}.mirek{left:64%;width:20vw}
+.scena .plot{z-index:2}
+.janusz{position:absolute;z-index:3;right:3.5%;bottom:0;width:min(18vw,30svh);margin-bottom:max(0px,calc(23.14vw - 37svh))}
+
+/* 2. Nosacz */
+.nosacz{position:relative;padding-block:clamp(64px,8vw,120px);background:var(--lawn);color:var(--cream)}
+.nosacz :focus-visible,.podglada :focus-visible,.kontakt :focus-visible{outline-color:var(--gold)}
+.kotwica{position:absolute;top:0}
+.nosacz-uklad{display:grid;grid-template-columns:minmax(0,1fr);gap:48px}
+.nosacz h2{font-size:min(clamp(2.25rem,1.4rem + 3.5vw,4.5rem),13vw)}
+.duzy{max-width:32em;margin-top:28px;font-size:clamp(1.1875rem,1.05rem + .55vw,1.5rem);line-height:1.45}
+.stan{margin-top:32px;font-size:1.125rem}.stan strong{font-weight:600;color:var(--gold)}.stan+p{margin-top:8px}
+.nosacz .linki{margin-top:24px}
+figure{margin:0}
+figcaption{margin-top:12px;font-size:.9375rem;color:#cfe0d0}
+.nosacz .gra{width:100%;border-radius:18px}
+
+/* 3. Dziesięć miejsc. Granicą między światami jest zawsze płot */
+.ploty-wstep{padding-block:clamp(72px,9vw,136px) clamp(48px,6vw,88px)}
+.ploty-wstep h2{max-width:13em}
+.ploty-wstep p{margin-top:20px;font-size:1.1875rem}
+.pas{position:relative;overflow:hidden}
+.pas-klatka{background:#d9e3cf}.pas-dzungla{background:#17381b;color:var(--cream)}.pas-kosmos{background:#1b2340;color:var(--cream)}
+.pas-tekst{position:relative;z-index:3;padding-top:56px}
+.pas h3{font-size:min(clamp(2.125rem,1.3rem + 3.4vw,4.25rem),12.5vw);line-height:1.04;letter-spacing:-.03em}
+.pas p{max-width:25em;margin-top:16px;font-size:1.1875rem;line-height:1.5}
+.pas-gra{position:relative;z-index:1;margin:32px 20px 0}
+.pas-gra .gra{width:100%}
+.plot-miejsce{position:relative;z-index:2}
+.plot-miejsce .plot{width:100%;max-width:none}
+/* Telefon: płot szerszy niż ekran, z zapasem na przesunięcie w bok */
+/* --pod: przezroczysty dół grafiki, chowany pod krawędzią, żeby świat kończył się płotem */
+.pas .plot-miejsce{--szer:max(780px,100vw);--pod:0;width:var(--szer);margin:-92px calc(50% - var(--szer)/2) calc(var(--szer)*var(--pod)*-1)}
+.pas-dzungla .plot-miejsce{--pod:.023;margin-top:-104px}.pas-kosmos .plot-miejsce{--pod:.034}
+.pas-klatka .plot-miejsce{--szer:max(780px,124vw)}
+.gosc{position:absolute;z-index:1;right:12px;bottom:96px;width:132px}
+.pary{display:grid;grid-template-columns:minmax(0,1fr)}
+.pol{overflow:hidden;padding-top:56px}
+.pol-pustynia{background:#f4c069}.pol-podziemia{background:#231a38;color:var(--cream)}
+.pol-tekst{padding-inline:var(--bok)}
+.pol p{margin-top:12px;font-size:1.125rem}
+.pol-scena{position:relative;margin-top:28px}
+.pol-scena .gra{width:calc(100% - 40px);margin-inline:20px}
+.pol .plot-miejsce{--szer:max(520px,104vw);width:var(--szer);margin:-64px calc(50% - var(--szer)/2) calc(var(--szer)*-.026)}
+.ulica{display:grid;grid-template-columns:minmax(0,1fr);margin:0;padding:0;list-style:none}
+.ulica li{padding:44px 0 40px}
+.ulica img{width:100%}
+.ulica h3{margin:20px var(--bok) 0}.ulica p{margin:6px var(--bok) 0}
+.u-podworko{background:#dfe5dd}.u-grill{background:#ffd79a}.u-swietlica{background:#f1dcc9}.u-plaza{background:#bfe3e1}
+
+/* 4. Jak robimy gry */
+.jak{padding-top:clamp(80px,10vw,152px)}
+.psy{padding-block:clamp(36px,4vw,56px) clamp(80px,9vw,136px)}
+.psy-tekst p{margin-top:14px;font-size:1.125rem}
+.psy ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,8.25rem),1fr));gap:36px 16px;margin:44px 0 0;padding:0;list-style:none}
+.psy li{display:flex;flex-direction:column;justify-content:flex-end;font-size:.9375rem;line-height:1.35}
+.psy img{width:auto;height:128px;margin-bottom:12px;object-fit:contain;object-position:left bottom}
+.psy b{font:600 1rem/1.3 var(--sora)}
+.psy span{margin-top:2px;color:#4a4f63}
+.podglada{overflow:hidden;background:#8a2f13;color:var(--cream)}
+.podglada-uklad{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-block:64px 72px}
+.okno{width:min(300px,80%)}
+.podglada h3{font-size:min(clamp(2rem,1.45rem + 2.3vw,3.5rem),12.5vw);line-height:1.08}
+.podglada p{margin-top:16px;font-size:1.125rem}
+.proba{margin-top:28px}
+.podglada .proba-pyt{font-weight:600}
+.proba-guziki:not([hidden]){display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.proba button{min-height:48px;padding:8px 18px;border:2px solid var(--cream);border-radius:10px;background:none;color:var(--cream);font-weight:600;font-size:1rem;line-height:1.2;cursor:pointer}
+.proba button[aria-pressed=true]{background:var(--cream);color:#6d210a}
+.proba-odp{margin:20px 0 0}
+.proba-odp dt{font-weight:600}
+.proba-odp dd{margin:4px 0 20px;font:600 clamp(1.375rem,1.1rem + 1.1vw,2rem)/1.25 var(--sora);color:#ffd98f;text-wrap:balance}
+/* Obie odpowiedzi leżą w tej samej komórce, więc wysokość się nie zmienia */
+.js .proba-odp{display:grid;grid-template-columns:minmax(0,1fr)}
+.js .proba-odp>div{grid-area:1/1}
+.js .proba-odp dt{display:none}
+.js .proba-odp>div:not(.widac){visibility:hidden;opacity:0;transform:translateY(8px)}
+.podglada .male,.robot .male{font-size:.9375rem}
+.podglada .male{margin-top:0}
+.drogi{padding-block:clamp(72px,8vw,128px);background:var(--night);color:var(--cream)}
+.drogi .wstep{margin-top:16px;font-size:1.125rem}
+.nazwy{margin-top:44px;font:700 min(clamp(1.5rem,.9rem + 2.6vw,3.25rem),10.5vw)/1.22 var(--sora);letter-spacing:-.025em;color:#9d96b8;text-wrap:wrap}
+.nazwy span{margin-right:.42em;white-space:nowrap}
+.nazwy .mocna{color:var(--gold)}
+.robot{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;padding-block:clamp(72px,8vw,128px)}
+.robot p{margin-top:14px;font-size:1.125rem}
+.robot dl{display:grid;gap:26px;margin:0}
+.robot dt{font-weight:600}
+.robot dd{margin:8px 0 0}
+.robot svg{width:100%;height:44px}
+.puste{fill:#e3d6bd}.pelne{fill:#c4530f}
+.robot dd span{display:block;margin-top:6px}
+.robot b{font:700 1.375rem/1 var(--sora)}
+
+/* 5. Kolejne gry, 6. Kontakt, stopka */
+/* Zachód: ten sam zegar co w wejściu, nieruchomy, środek tarczy na dolnej krawędzi pasa */
+.dalej{--slonce:300px;position:relative;overflow:hidden;padding-block:clamp(72px,8vw,120px) 190px;background:linear-gradient(#ffc877,#f0854a)}
+.dalej .wrap{position:relative}
+.dalej p{margin-top:16px;font-size:1.1875rem}
+.zachod{position:absolute;left:calc(50% - var(--slonce)/2);bottom:calc(var(--slonce)/-2);width:var(--slonce)}
+.kontakt{padding-top:clamp(72px,8vw,120px);background:var(--night);color:var(--cream)}
+.kontakt-uklad{display:grid;grid-template-columns:minmax(0,1fr);gap:48px}
+.kontakt h3{font-size:1.375rem}
+.kontakt p{margin-top:12px}
+.kontakt .linki{margin-top:4px}
+.kontakt .dokumenty{margin-top:40px}
+.kontakt address,.kontakt address i{font-style:normal}
+.ciag{white-space:nowrap}
+/* E-mail: cały adres ma 14,5 em, część do @ 9,1 em. Mieści się w kolumnie w jednym wierszu, a przy dużym tekście łamie się po @ */
+.kontakt-uklad>div{container-type:inline-size}
+.mail{display:inline-flex;align-items:center;min-height:44px;font:600 clamp(1.125rem,.9rem + 1vw,1.75rem)/1.3 var(--sora);color:var(--gold);overflow-wrap:anywhere}
+.mail{font-size:min(10.9cqi,clamp(1.125rem,.9rem + 1vw,1.75rem),max(1.125rem,6.85cqi))}
+@container (max-width:28em){.kontakt .numer{display:block}.kontakt address i{display:none}}
+.stopka{background:var(--night);color:#c9c3dc;font-size:.9375rem}
+.stopka .wrap{padding-block:64px 48px}
+.stopka img{width:168px}
+.stopka p{margin-top:12px}
+
+@media (max-width:767px){
+  .gora{min-height:64px}
+  .gora nav a:nth-child(-n+2){display:none}
+  .znak{font-size:1.125rem}.znak svg{width:32px}
+  .wejscie{--zegar:min(400px,46svh,90vw);min-height:clamp(720px,100svh,860px)}
+  /* Dwa wiersze od 320 px, a przy tekście 200% litery nadal rosną */
+  h1{max-width:none;font-size:min(1.1rem + 4.7vw,3.5rem)}
+  .wejscie-tekst{padding-top:calc(20px + 4rem);padding-bottom:calc(var(--zegar) + 116px)}
+  .wejscie-tekst p{max-width:27em;margin-top:14px}
+  .guzik{min-height:52px;margin-top:20px}
+  .zegar{left:50%;top:auto;bottom:clamp(76px,13.2svh,112px);width:var(--zegar);translate:-50% 0}
+  .scena{bottom:-14px;height:180px}
+  .scena .plot,.trawa,.scena::after{left:calc(50% - 390px);right:auto;width:780px}
+  .ktos{bottom:52px}
+  .kosiarz{left:calc(50% - 186px);width:138px}.mirek{left:calc(50% - 62px);width:150px}
+  .janusz{right:6px;bottom:20px;width:126px;margin:0}
+  .nosacz .gra{max-width:360px}
+  .kontakt .numer{display:block}.kontakt address i{display:none}
+}
+@media (max-width:359px){h1{font-size:calc(.9rem + 4.7vw)}}
+@media (min-width:768px){
+  .nosacz-uklad{grid-template-columns:minmax(0,1fr) clamp(260px,34vw,440px);gap:clamp(40px,8vw,120px);align-items:center}
+  /* --widac: ile płotu widać nad dołem pasa. Zrzut zawsze kończy się za płotem */
+  .pas{--widac:23.2vw;min-height:clamp(520px,57vw,980px)}
+  .pas-klatka{--widac:27vw}
+  .pas-tekst{padding-top:clamp(48px,8vw,120px);padding-bottom:calc(var(--widac) + 32px)}
+  .pas .pas-tekst>*{max-width:min(25em,36vw,440px)}
+  .pas h3{font-size:min(clamp(2.125rem,1.3rem + 3.4vw,4.25rem),6.4vw,80px)}
+  .pas-gra{position:absolute;top:0;bottom:10.8vw;right:max(5%,calc(50% - 560px));width:clamp(360px,42vw,680px);margin:0}
+  .pas-gra .gra{height:100%;object-fit:cover;object-position:50% 0}
+  .pas-dzungla .pas-tekst{display:grid;align-content:start;justify-content:end}
+  .pas-dzungla .pas-tekst>*{width:40vw;max-width:480px}
+  .pas-dzungla .pas-gra{bottom:9.6vw;right:auto;left:max(5%,calc(50% - 592px))}
+  .pas .plot-miejsce{position:absolute;left:0;bottom:-3.4vw;width:100%;margin:0}
+  .pas-klatka .plot-miejsce{bottom:-6vw;width:110%}
+  .gosc{right:max(1.5vw,calc(50% - 700px));bottom:15vw;width:clamp(120px,13vw,190px)}
+  .pary{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pol{display:flex;flex-direction:column;padding-top:80px}
+  .pol-scena{margin-top:auto;padding-top:28px}
+  .pol-scena .gra{width:68%;margin-inline:auto}
+  .pol .plot-miejsce{width:104%;margin:-14% 0 -2.7% -2%}
+  .ulica{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ulica li{display:flex;flex-direction:column;padding:64px 0 56px}
+  .ulica img{margin-top:auto}
+  .psy ul{grid-template-columns:repeat(5,minmax(0,1fr));gap:56px 24px}
+  .psy img{height:172px}
+  .podglada-uklad{grid-template-columns:minmax(260px,5fr) minmax(0,7fr);gap:64px;align-items:end;padding-block:88px 0}
+  .podglada-uklad>div{padding-bottom:88px}
+  .okno{width:100%;max-width:402px}
+  .robot{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:28px 80px}
+  .robot .male{grid-column:2}
+  .kontakt-uklad{grid-template-columns:repeat(2,minmax(0,1fr));gap:80px}
+}
+@media (min-width:768px) and (max-width:1199px){
+  h1{font-size:calc(.6rem + 4.2vw)}
+  .wejscie-tekst p{max-width:min(27em,44vw)}
+}
+@media (min-width:1024px){
+  .dalej{--slonce:min(520px,36vw);padding-bottom:clamp(72px,8vw,120px)}
+  .zachod{left:auto;right:max(var(--bok),calc(50% - 656px + var(--bok)))}
+  .dalej h2,.dalej p{max-width:min(24em,100% - var(--slonce) - 32px)}
+}
+@media (min-width:1024px) and (max-width:1199px){h1{max-width:var(--kol)}}
+@media (min-width:768px) and (max-width:1023px){
+  .wejscie{--zegar:min(72svh,42vw);--kol:calc(57vw - var(--bok) - 24px)}
+  .zegar{left:auto;right:1vw}
+  .wejscie-tekst{padding-bottom:calc(min(23.14vw,37svh) + 10vw)}
+}
+@media (hover:hover) and (pointer:fine){
+  .guzik:hover{background:#2c3555}
+  .gora nav a:hover{text-decoration:underline}
+}
+
+/* Ruch: tylko na ekranie i tylko bez „ogranicz ruch”. Stany początkowe przewijania istnieją dopiero pod .js */
+@media screen and (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .guzik{transition:transform 140ms var(--wyjscie),background-color 160ms ease}
+  .proba button{transition:transform 140ms var(--wyjscie)}
+  .js .proba-odp>div{transition:opacity 180ms ease,transform 220ms var(--wyjscie),visibility 220ms}
+
+  .zegar .min{animation:minuty 900ms var(--przejscie) both}
+  .zegar .godz{animation:godziny 900ms var(--przejscie) both}
+  .niebo{animation:swit 700ms ease 500ms both}
+  .zegar .promienie{animation:swit 400ms ease 850ms both}
+  .kosiarz{animation:zza 520ms var(--wyjscie) 820ms both}
+  .mirek{animation:zza 560ms var(--wyjscie) 940ms both}
+
+  .js .pas-klatka:not(.weszlo) .plot{transform:translateX(-9%)}
+  .js .pas-klatka:not(.weszlo) .gosc{opacity:0;transform:translateX(70%) rotate(7deg)}
+  .js .pas-dzungla:not(.weszlo) .plot{transform:translateY(-34%)}
+  .js .pas-kosmos:not(.weszlo) .gra{transform:translateY(-7%) rotate(-2.5deg)}
+  .js .pol-pustynia:not(.weszlo) .plot{transform:translateY(46%)}
+  .js .pol-podziemia:not(.weszlo) .gra{opacity:.22}
+  .js .robot:not(.weszlo) .pelne{opacity:0}
+  .weszlo.pas-klatka .plot,.weszlo.pas-dzungla .plot{transition:transform 900ms var(--opadanie)}
+  .weszlo .gosc{transition:transform 560ms var(--wyjscie) 380ms,opacity 160ms ease 380ms}
+  .weszlo.pas-kosmos .gra{transition:transform 1400ms var(--przejscie)}
+  .weszlo.pol-pustynia .plot{transition:transform 700ms var(--wyjscie)}
+  .weszlo.pol-podziemia .gra{transition:opacity 900ms ease 120ms}
+  .weszlo .pelne{transition:opacity 420ms ease}
+  .weszlo div:nth-child(2)>dd .pelne{transition-delay:260ms}
+  .weszlo div:nth-child(3)>dd .pelne{transition-delay:620ms}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .psy img{transition:transform 200ms var(--wyjscie)}
+  .psy li:hover img{transform:translateY(-6px)}
+}
+@keyframes minuty{from{transform:rotate(-60deg)}}
+@keyframes godziny{from{transform:rotate(115deg)}}
+@keyframes swit{from{opacity:0}}
+@keyframes zza{0%{opacity:0;transform:translateY(62%)}15%{opacity:1}}
